@@ -43,7 +43,9 @@ doc_events = {
     "Stock Entry": {
         "before_validate": [
             "subcontracting_development.manufacturing.material_transfer_work_order.prepare_material_transfer_for_manufacture",
-            "subcontracting_development.manufacturing.material_transfer_work_order.prepare_subcontractor_receipt_finished_good"
+            "subcontracting_development.manufacturing.material_transfer_work_order.prepare_subcontractor_receipt_finished_good",
+            "subcontracting_development.manufacturing.material_transfer_work_order.validate_stock_entry_subcontractor"
+
         ],
 
         "on_submit":

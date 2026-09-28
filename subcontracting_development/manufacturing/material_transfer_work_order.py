@@ -490,3 +490,41 @@ def prepare_subcontractor_receipt_finished_good(doc, method=None):
 
     # Finished Good should not carry challan number
     finished_good.custom_challan_no = None
+
+    
+def validate_stock_entry_subcontractor(doc, method=None):
+    if not doc.work_order:
+        return
+
+    work_order_subcontractor = frappe.db.get_value(
+        "Work Order",
+        doc.work_order,
+        "custom_subcontractor"
+    )
+
+    if not work_order_subcontractor:
+        frappe.throw(
+            _("No subcontractor is assigned to Work Order {0}.").format(
+                doc.work_order
+            )
+        )
+
+    if not doc.custom_subcontractor:
+        frappe.throw(
+            _("Please select subcontractor {0} for Work Order {1}.").format(
+                work_order_subcontractor,
+                doc.work_order
+            )
+        )
+
+    if doc.custom_subcontractor != work_order_subcontractor:
+        frappe.throw(
+            _(
+                "Subcontractor {0} is not allowed for Work Order {1}. "
+                "The subcontractor must be {2}."
+            ).format(
+                doc.custom_subcontractor,
+                doc.work_order,
+                work_order_subcontractor
+            )
+        )
