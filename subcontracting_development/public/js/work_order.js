@@ -184,6 +184,12 @@
 // });
 
 
+//         // Make Create button primary
+//         create_btn.addClass("btn-primary");
+//     }
+
+// });
+
 
 frappe.ui.form.on("Work Order", {
 
