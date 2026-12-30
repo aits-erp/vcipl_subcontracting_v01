@@ -1,0 +1,11 @@
+[
+ {
+  "add_to_transit": 0,
+  "docstatus": 0,
+  "doctype": "Stock Entry Type",
+  "is_standard": 0,
+  "modified": "2026-09-07 17:33:45.406096",
+  "name": "Subcontractor Receipt",
+  "purpose": "Repack"
+ }
+]
