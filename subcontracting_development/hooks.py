@@ -17,27 +17,6 @@ doctype_js = {
 }
 
 
-
-
-# fixtures = [
-#     {
-#         "dt": "Custom Field",
-#         "filters": [
-#             ["name", "in", [
-#                 "Stock Entry-custom_subcontractor",
-#                 "Stock Entry-custom_finished_good",
-#                 "Stock Entry-custom_finished_good_warehouse",
-#                 "Stock Entry-custom_finished_good_qty",
-#                 "Stock Entry-custom_contractor_challan",
-#                 "Stock Entry-custom_contractor_challans",
-#                 "Stock Entry Detail-custom_challan_no",
-#                 "Work Order-custom_subcontractor"
-#             ]]
-#         ]
-#     }
-# ]
-
-
 fixtures = [
     {
         "dt": "Custom Field",

@@ -419,10 +419,16 @@ def prepare_subcontractor_receipt_finished_good(doc, method=None):
         Purpose = Repack
     """
 
-    if doc.stock_entry_type != "Subcontractor Receipt":
+    # if doc.stock_entry_type != "Subcontractor Receipt":
+    #     return
+
+    # if doc.purpose != "Repack":
+    #     return
+
+    if doc.stock_entry_type != "Send to Subcontractor":
         return
 
-    if doc.purpose != "Repack":
+    if doc.purpose != "Send to Subcontractor":
         return
 
     if not doc.custom_finished_good:

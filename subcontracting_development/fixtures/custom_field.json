@@ -349,7 +349,7 @@
   "collapsible_depends_on": null,
   "columns": 0,
   "default": null,
-  "depends_on": "eval:doc.stock_entry_type==\"Subcontractor Receipt\"",
+  "depends_on": "eval:doc.stock_entry_type==\"Send to Subcontractor\"",
   "description": null,
   "docstatus": 0,
   "doctype": "Custom Field",

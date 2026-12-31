@@ -2,9 +2,13 @@ import frappe
 from frappe import _
 
 
-SUBCONTRACTOR_RECEIPT_TYPE = "Subcontractor Receipt"
+# SUBCONTRACTOR_RECEIPT_TYPE = "Subcontractor Receipt"
+# MATERIAL_TRANSFER_PURPOSE = "Material Transfer for Manufacture"
+# REPACK_PURPOSE = "Repack"
+
+SUBCONTRACTOR_RECEIPT_TYPE = "Send to Subcontractor"
 MATERIAL_TRANSFER_PURPOSE = "Material Transfer for Manufacture"
-REPACK_PURPOSE = "Repack"
+REPACK_PURPOSE = "Send to Subcontractor"
 
 # Confirmed custom field on Stock Entry
 SUBCONTRACTOR_FIELD = "custom_subcontractor"
