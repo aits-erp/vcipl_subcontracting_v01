@@ -1,18 +1,18 @@
 frappe.ui.form.on("Stock Entry", {
     refresh(frm) {
-        // if (
-        //     frm.doc.stock_entry_type !== "Subcontractor Receipt" ||
-        //     frm.doc.purpose !== "Repack"
-        // ) {
-        //     return;
-        // }
-
         if (
-            frm.doc.stock_entry_type !== "Send to Subcontractor" ||
-            frm.doc.purpose !== "Send to Subcontractor"
+            frm.doc.stock_entry_type !== "Subcontractor Receipt" ||
+            frm.doc.purpose !== "Repack"
         ) {
             return;
         }
+
+        // if (
+        //     frm.doc.stock_entry_type !== "Send to Subcontractor" ||
+        //     frm.doc.purpose !== "Send to Subcontractor"
+        // ) {
+        //     return;
+        // }
 
         // Finished Good filter
         // frm.set_query("custom_finished_good", function () {

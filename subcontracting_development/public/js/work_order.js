@@ -349,7 +349,8 @@ frappe.ui.form.on("Work Order", {
                     "erpnext.manufacturing.doctype.work_order.work_order.make_stock_entry",
                     {
                         work_order_id: frm.doc.name,
-                        purpose: "Material Transfer for Manufacture",
+                        // purpose: "Material Transfer for Manufacture",
+                        purpose: "Send to Subcontractor",
                         qty: qty
                     }
                 ).then(function (stock_entry) {
